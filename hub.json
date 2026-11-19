@@ -1,0 +1,11 @@
+{
+  "schema": "hub.json (draft)",
+  "name": "Image Tools",
+  "what_it_does": "Convert, resize, crop, redact and annotate images in your browser: nothing is uploaded, no tracking.",
+  "owner": "AgentiCCells",
+  "team": "factory@AgentiCCells.dinis, instructed by Dinis Cruz",
+  "licence": { "code": "Apache-2.0", "text": "CC BY 4.0" },
+  "repository": "https://github.com/AgentiCCells/AgentiCCells__Site__Image-Tools",
+  "live_address": "https://image-tools.agenticcells.site",
+  "version_from": "https://image-tools.agenticcells.site/version.json"
+}
