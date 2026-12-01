@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-01",
+  "how": "scripts/privacy-check.mjs (headless Chromium, a fresh profile per page, the built site served locally and shown here with its live address; requests to any other host are blocked and counted)",
+  "pages": [
+    {
+      "page": "/",
+      "label": "/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/how-to-use/",
+      "label": "/how-to-use/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/how-to-use/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/how-it-works/",
+      "label": "/how-it-works/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/how-it-works/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/limits/",
+      "label": "/limits/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/limits/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/how-to-check/",
+      "label": "/how-to-check/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/how-to-check/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/faq/",
+      "label": "/faq/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/faq/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/en-gb/image-tools/",
+      "label": "/en-gb/image-tools/ (the tool page)",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/en-gb/image-tools/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/_common/css/tools.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/assets/frame.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-editor.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/_common/js/build-info.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/base/v1/v1.0/v1.0.0/sg-component.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/core/image/v1/v1.0/v1.0.0/sg-image.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-crop.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-redact.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-text.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/tokens/v1/v1.0/v1.0.0/sg-tokens.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.html",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-editor.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/en-gb/image-tools/",
+      "label": "The tool, used once: loaded a 240x160 PNG through the file input, resized it to 50% and converted it to JPEG; the download (test-card.jpg, 1153 bytes) is a JPEG of 120x80 and decodes; 2 request(s) while using it",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/en-gb/image-tools/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/_common/css/tools.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/assets/frame.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-editor.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/_common/js/build-info.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/core/image/v1/v1.0/v1.0.0/sg-image.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-crop.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-redact.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-text.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/base/v1/v1.0/v1.0.0/sg-component.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/tokens/v1/v1.0/v1.0.0/sg-tokens.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.html",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-editor.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-editor.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-editor.css",
+          "type": "stylesheet"
+        }
+      ]
+    }
+  ]
+}

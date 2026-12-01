@@ -1,0 +1,107 @@
+{
+  "about": "What this site vendors from SGraph-AI__Tools, and every change made to it. Read by scripts/vendor.mjs.",
+  "source": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools",
+  "commit": "a905a5cae8498d3f104234353b229c4c5c0af6e5",
+  "licence": "Apache-2.0",
+  "tool": "image-tools",
+  "tool_page": "/en-gb/image-tools/",
+  "files": [
+    "/en-gb/image-tools/index.html",
+    "/_common/css/tools.css",
+    "/_common/favicon.svg",
+    "/components/tokens/v1/v1.0/v1.0.0/sg-tokens.css",
+    "/components/base/v1/v1.0/v1.0.0/sg-component.js",
+    "/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.js",
+    "/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.html",
+    "/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.css",
+    "/components/image/v1/v1.0/v1.0.0/sg-image-editor.js",
+    "/components/image/v1/v1.0/v1.0.0/sg-image-editor.css",
+    "/components/image/v1/v1.0/v1.0.0/sg-image-crop.js",
+    "/components/image/v1/v1.0/v1.0.0/sg-image-crop.css",
+    "/components/image/v1/v1.0/v1.0.0/sg-image-redact.js",
+    "/components/image/v1/v1.0/v1.0.0/sg-image-redact.css",
+    "/components/image/v1/v1.0/v1.0.0/sg-image-text.js",
+    "/components/image/v1/v1.0/v1.0.0/sg-image-text.css",
+    "/core/image/v1/v1.0/v1.0.0/sg-image.js"
+  ],
+  "edits": [
+    {
+      "file": "/en-gb/image-tools/index.html",
+      "find": "    <script type=\"module\" src=\"https://dev.sgraph.ai/_common/js/components/sg-site-header/v1/v1.0/v1.0.6/sg-site-header.js\"></script>\n    <sg-site-header site=\"Send\">\n        <div slot=\"locale\" id=\"locale-picker\"></div>\n    </sg-site-header>\n",
+      "replace": "",
+      "why": "removed the site header loaded from dev.sgraph.ai (another host); this site adds its own"
+    },
+    {
+      "file": "/en-gb/image-tools/index.html",
+      "find": "        #send-drop-area {\n            margin-top: 1.5rem;\n            display: none;\n        }\n\n        #send-drop-area.visible {\n            display: block;\n        }\n\n",
+      "replace": "",
+      "why": "removed the styles for the send-drop area, which is removed below"
+    },
+    {
+      "file": "/en-gb/image-tools/index.html",
+      "find": "        <div id=\"send-drop-area\">\n            <script type=\"module\" src=\"/components/send-drop/v1/v1.0/v1.0.0/sg-send-drop.js\"></script>\n            <sg-send-drop id=\"send-drop\"></sg-send-drop>\n        </div>\n\n",
+      "replace": "",
+      "why": "removed the send-drop component, which uploads the image to SG/Send (send.sgraph.ai and others) and loads jszip from cdn.jsdelivr.net; nothing may be sent to another host. Local download stays (the editor saves the file itself)"
+    },
+    {
+      "file": "/en-gb/image-tools/index.html",
+      "find": "    <script type=\"module\" src=\"/components/site-footer/v1/v1.0/v1.0.0/sg-site-footer.js\"></script>\n    <sg-site-footer\n        brand-desc=\"Free browser-based tools that run entirely on your device. No uploads, no servers, no tracking.\"\n        columns='[{\"title\":\"Tools\",\"links\":[{\"label\":\"Image Tools\",\"href\":\"./\"},{\"label\":\"All Tools\",\"href\":\"/en-gb/\"}]},{\"title\":\"SGraph\",\"links\":[{\"label\":\"sgraph.ai\",\"href\":\"https://sgraph.ai/en-gb/\"},{\"label\":\"send.sgraph.ai\",\"href\":\"https://send.sgraph.ai\"},{\"label\":\"GitHub\",\"href\":\"https://github.com/the-cyber-boardroom/SGraph-AI__Tools\"}]}]'>\n    </sg-site-footer>\n",
+      "replace": "",
+      "why": "removed the upstream site footer; this site adds its own"
+    },
+    {
+      "file": "/en-gb/image-tools/index.html",
+      "find": "        const sendDropArea = document.getElementById('send-drop-area')\n        const sendDrop     = document.getElementById('send-drop')\n",
+      "replace": "",
+      "why": "send-drop removed: drop its element references"
+    },
+    {
+      "file": "/en-gb/image-tools/index.html",
+      "find": "            sendDropArea.classList.remove('visible')\n\n",
+      "replace": "\n",
+      "why": "send-drop removed: nothing to hide when a file is chosen"
+    },
+    {
+      "file": "/en-gb/image-tools/index.html",
+      "find": "        /* --- Editor exports an image → trigger download and offer to sg-send-drop --- */\n        editor.addEventListener('image-exported', (e) => {\n            const { file, blob, filename } = e.detail\n\n            /* Trigger browser download */\n            const exportFile = file || new File([blob], filename || 'image.png', { type: blob.type })\n            const url = URL.createObjectURL(exportFile)\n            const a = document.createElement('a')\n            a.href = url\n            a.download = exportFile.name\n            a.click()\n            URL.revokeObjectURL(url)\n\n            /* Offer to sg-send-drop */\n            if (sendDrop && typeof sendDrop.offerFile === 'function') {\n                sendDropArea.classList.add('visible')\n                sendDrop.offerFile(exportFile)\n            }\n        })\n\n        /* --- Start Over",
+      "replace": "        /* --- Start Over",
+      "why": "removed the 'image-exported' listener, which offered the exported file to send-drop. It never ran: the editor fires 'sg-image-export', not 'image-exported'. The editor downloads the file itself, so local download is unchanged"
+    },
+    {
+      "file": "/en-gb/image-tools/index.html",
+      "find": "            sendDropArea.classList.remove('visible')\n            dropzoneArea.classList.remove('hidden')\n\n            /* Reset send-drop if it has a reset method */\n            if (sendDrop && typeof sendDrop.reset === 'function') {\n                sendDrop.reset()\n            }\n",
+      "replace": "            dropzoneArea.classList.remove('hidden')\n",
+      "why": "send-drop removed: Start Over no longer resets it"
+    },
+    {
+      "file": "/components/image/v1/v1.0/v1.0.0/sg-image-crop.js",
+      "find": "    #onPointerDown(e) {\n        if (e.button !== 0) return;\n        const pos = this.#getLocalCoords(e);\n",
+      "replace": "    #onPointerDown(e) {\n        if (e.button !== 0) return;\n        // Ignore presses on the controls (as sg-image-redact.js does): otherwise Apply starts a new, empty selection\n        if (e.target.closest && e.target.closest('.sg-crop-controls')) return;\n        const pos = this.#getLocalCoords(e);\n",
+      "why": "crop fix: a press on Apply, Cancel or a shape button reached the overlay and started a new empty selection, so Apply always cropped to 0 x 0 and the image could no longer be downloaded. Ignore presses on the controls, as the redact overlay does"
+    },
+    {
+      "file": "/components/image/v1/v1.0/v1.0.0/sg-image-crop.js",
+      "find": "    #apply() {\n        if (!this.#hasSelection) return;\n",
+      "replace": "    #apply() {\n        if (!this.#hasSelection || this.#selection.w < 1 || this.#selection.h < 1) return;\n",
+      "why": "crop fix: Apply with an empty selection (a click without a drag) cropped to 0 x 0; now it does nothing"
+    },
+    {
+      "file": "/components/image/v1/v1.0/v1.0.0/sg-image-crop.css",
+      "find": "    bottom: -52px;\n",
+      "replace": "    bottom: 12px;\n",
+      "why": "crop fix: the crop controls sat 52px below the image, where the editor preview (overflow: hidden) cut them off, so Apply could not be seen. Place them inside the image, as the redact and text controls are"
+    },
+    {
+      "file": "/components/image/v1/v1.0/v1.0.0/sg-image-crop.css",
+      "find": "    white-space: nowrap;\n    z-index: 20;\n",
+      "replace": "    flex-wrap: wrap;\n    justify-content: center;\n    width: max-content;\n    max-width: calc(100% - 16px);\n    z-index: 20;\n",
+      "why": "phone-width fix: the crop controls were one line that did not wrap, so on a 375px screen the first and last buttons were cut off by the image edge. Let them wrap within the image"
+    },
+    {
+      "file": "/components/image/v1/v1.0/v1.0.0/sg-image-redact.css",
+      "find": "    white-space: nowrap;\n    z-index: 20;\n",
+      "replace": "    flex-wrap: wrap;\n    justify-content: center;\n    width: max-content;\n    max-width: calc(100% - 16px);\n    z-index: 20;\n",
+      "why": "phone-width fix: the redact controls were one line that did not wrap, so on a 375px screen the first and last buttons were cut off by the image edge. Let them wrap within the image"
+    }
+  ]
+}

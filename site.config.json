@@ -1,0 +1,9 @@
+{
+  "about": "The settings for this site. domain is the one setting for where it lives; hub.json live_address must match (the validator checks).",
+  "domain": "image-tools.agenticcells.site",
+  "name": "Image Tools",
+  "card_line": "Convert, resize, crop, redact and annotate images in your browser. No tracking.",
+  "hub": "https://tools.agenticcells.site",
+  "tool_page": "/en-gb/image-tools/",
+  "upstream": { "source": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools", "commit": "a905a5cae8498d3f104234353b229c4c5c0af6e5" }
+}
