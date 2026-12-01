@@ -16,5 +16,6 @@ order: 4
 - **GIF animation is lost.** The tool works on a single still picture.
 - **SVG becomes pixels.** An SVG drawing is turned into a picture at its own size; the result is not an SVG.
 - **Text uses your device's fonts**, so it can look slightly different on another device. Text is one line at a time.
+- **The Text tool is awkward on a phone.** At phone width its controls sit over most of the picture, leaving a narrow strip at the top to tap where the text goes. It works, but a larger screen is easier.
 - **Very large images** depend on your browser's memory and its limit on canvas size.
 - **The result is a new file.** It is written from the pixels on the canvas, so details stored in the original file, such as camera data, are not copied across. If you need them, keep the original.

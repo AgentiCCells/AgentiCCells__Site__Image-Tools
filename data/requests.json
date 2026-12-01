@@ -239,6 +239,11 @@
         },
         {
           "method": "GET",
+          "url": "https://image-tools.agenticcells.site/components/base/v1/v1.0/v1.0.0/sg-component.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
           "url": "https://image-tools.agenticcells.site/core/image/v1/v1.0/v1.0.0/sg-image.js",
           "type": "script"
         },
@@ -255,11 +260,6 @@
         {
           "method": "GET",
           "url": "https://image-tools.agenticcells.site/components/image/v1/v1.0/v1.0.0/sg-image-text.js",
-          "type": "script"
-        },
-        {
-          "method": "GET",
-          "url": "https://image-tools.agenticcells.site/components/base/v1/v1.0/v1.0.0/sg-component.js",
           "type": "script"
         },
         {
